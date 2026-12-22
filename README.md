@@ -1,114 +1,123 @@
-# Hi there, I'm Devindu Malshan 👋
-
-Data Science / ML Engineer Student who develops intelligent systems that predict problems, optimise decisions, improve operational efficiency, and produce measurable cost savings
-
-
----
-
-### 🚀 About Me
-
-* 🧠 **Current Focus:** Advanced Deep Learning, Generative AI applications, and robust MLOps pipelines.
-* 🎓 **Education:** Pursuing a B.Sc. (Hons) in Data Science from London Metropolitan University and completing a Pearson BTEC Level 5 HND in Computing at ESOFT Metro College.
-* 💼 **Professional Approach:** Experienced in translating complex technical architectures into user-centric interfaces and automated data-driven solutions.
-* 📍 **Location:** Kalutara, Sri Lanka
-
----
-
-### 🛠️ Technical Tech Stack
-
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![C#](https://img.shields.io/badge/C%23-68217A?style=flat-square&logo=csharp&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
-| **Web Development** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white) ![ChartJS](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white) ![NodeJS](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) |
-| **AI, Data Science & Analytics** | ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![PowerBI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=microsoft-power-bi&logoColor=black) ![Google Analytics](https://img.shields.io/badge/Google_Analytics-E37400?style=flat-square&logo=google-analytics&logoColor=white) |
-| **Cloud & Databases** | ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
-| **IoT, Virtualization & Net** | ![VMware](https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white) ESP8266, NodeMCU, hardware arrays, MQTT protocols, Node-RED, Blynk IoT, Cisco Packet Tracer, VLAN/VLSM Routing |
-| **Design & Productivity Tools** | ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) ![Balsamiq](https://img.shields.io/badge/Balsamiq-CC0000?style=flat-square&logo=balsamiq&logoColor=white) Git, GitHub, VS Code, Canvas-Confetti, FontAwesome |
-
----
-
-### 🚀 Featured Projects
-
-#### ⚡ NEXSPARK '25 — Community IT & Cybersecurity Initiative
-* **Description:** Successfully launched and led a high-impact community skill development, IT architecture, and foundational cybersecurity training event at Gurulugomi Maha Vidyalaya, Kalutara North, focusing on accelerating digital literacy and security fundamentals for young students.
-* **Core Domains:** Project Leadership, IT Delivery, Cybersecurity Mentorship, Soft Skill Development
-
-#### 🔄 Lanka E-Loop Innovations
-* **Description:** An enterprise-grade, real-time Operations Control System and Resource Planning (ERP) platform designed to power modern electronic waste collection, raw material processing, and carbon-neutral upcycled manufacturing operations.
-* **Tech Stack:** `React.js`, `TypeScript`, `JavaScript`
-
-#### 🏥 RemoMed Portal
-* **Description:** A highly responsive and secure digital telemedicine portal designed specifically to optimize practice workflows, scheduling, and patient interaction channels for modern medical practitioners.
-* **Tech Stack:** `HTML5`, `Tailwind CSS`
-
-#### 🌍 Eco-Tourism Cloud Platform
-* **Description:** A sustainable, data-driven travel experiences platform built to empower eco-conscious travelers with interactive logging, planning tools, and resource metrics.
-* **Tech Stack:** `HTML5`, `Vanilla JavaScript`, `Tailwind CSS`, `Chart.js`, `FontAwesome 6`
-
-#### 🏙️ Urban Nexus — Smart City Prototype
-* **Description:** A smart city management system prototype showcasing role-based dashboards for citizens and administrators covering energy monitoring, public safety tracking, and automated transit systems.
-* **Tech Stack:** `Figma (Advanced UI/UX)`, Interactive Prototyping
-
-#### 🎵 Sonicsieve Metadata Song Studio
-* **Description:** A clean, high-fidelity digital desktop studio layout tailored for managing, previewing, and enriching localized audio files with descriptive high-fidelity metadata.
-* **Tech Stack:** `HTML5`, `Tailwind CSS`
-
-#### ⏰ Timely Aura Premium Alarm App
-* **Description:** A gorgeous frontend modernization and structural reimagining of the legendary, fluidly animated Timely Alarm Clock application.
-* **Tech Stack:** `HTML5`, `Vanilla JavaScript`, `Tailwind CSS`
-
-#### 📡 HydroSentinel — IoT Smart Agriculture for Extreme Environments
-* **Description:** An advanced IoT-based soil moisture monitoring and automated precision irrigation system engineered for controlled environmental agriculture, optimized for conceptual deployment configurations in Martian agricultural simulation units.
-* **Tech Stack:** `ESP8266`, `MQTT Protocols`, `Node-RED Architecture`, `Blynk IoT Ecosystem`, Hardware Sensor Integration
-
----
-
-### 📜 Professional Certifications
-
-* **Google Cloud Specialization** — Machine Learning on Google Cloud
-* **Google Cloud Specialization** — MLOps: Machine Learning Operations
-* **Google Cloud Certification** — Production Machine Learning Systems & Generative AI Fundamentals
-* **Google Professional Certificate** — Google IT Support Specialization
-
----
-
-### 📊 Codebase Metrics & Development Standards
-
-| Metric / Focus | Target / Status | Ecosystem Tools |
-| :--- | :--- | :--- |
-| **Development Workflow** | ![Git Flow](https://img.shields.io/badge/Workflow-Git--Flow-007ACC?style=flat-square) | Branching, Pull Requests, Code Reviews |
-| **Architecture Preference** | ![MVC & Modular](https://img.shields.io/badge/Architecture-MVC%20%2F%20Modular-brightgreen?style=flat-square) | Clean architecture, OOP, Component isolation |
-| **Database & Analytics** | ![Relational Data](https://img.shields.io/badge/Data-SQL%20%26%20PowerBI-blue?style=flat-square) | Query optimization, Business Intelligence, Data Pipelines |
-| **Infrastructure Context** | ![Cloud Hybrid](https://img.shields.io/badge/Cloud-GCP%20%2F%20AWS%20%2F%20VMware-orange?style=flat-square) | Virtualized environments, Cloud resources, MLOps |
-
----
-
-### 📊 Codebase Contribution Graph
-
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=devindu22&theme=react-dark&hide_border=true&area=true" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:06b6d4,100:8b5cf6&height=210&section=header&text=Devindu%20Malshan&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=Data%20Science%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20MLOps&descAlignY=57&animation=fadeIn" alt="Devindu Malshan" />
 </p>
-
+ 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=0EA5E9&center=true&vCenter=true&width=640&lines=Turning+data+into+decisions;Building+ML+pipelines+with+MLOps+in+mind;Connecting+sensors%2C+cloud+and+models;Shipping+web+apps+people+can+try" alt="What I do" />
+</p>
+ 
+<p align="center">
+  <a href="https://devindu22.github.io"><img src="https://img.shields.io/badge/Explore_My_Portfolio-0EA5E9?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/devindu-malshan-palandagama-acharige/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:devindu.m@outlook.com"><img src="https://img.shields.io/badge/Email-8B5CF6?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Email" /></a>
+</p>
+ 
 ---
-
-### 📫 Connect With Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/devindu-malshan-palandagama-acharige/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://devindu-malshan-portfolio.netlify.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-00C2FF?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="mailto:devindu.m@outlook.com">
-    <img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Email" />
-  </a>
+ 
+## 👋 About me
+ 
+```python
+class Devindu:
+    focus     = ["Data Science", "Machine Learning", "MLOps", "Generative AI"]
+    studying  = "BSc (Hons) Data Science, London Metropolitan University"
+    completed = "Pearson BTEC Level 5 HND in Computing, ESOFT Metro College"
+    previously = "IT Tutor, ESOFT Metro College (Sep - Dec 2026)"
+    based_in  = "Kalutara, Sri Lanka"
+    goal      = "Systems that predict problems and support better decisions"
+    open_to   = "Data science opportunities"
+```
+ 
+## 🔭 How I like to build
+ 
+```mermaid
+flowchart LR
+    A[📡 Sensors and data] --> B[🧹 Clean and engineer features]
+    B --> C[🧠 Train and evaluate]
+    C --> D[☁️ Deploy]
+    D --> E[📈 Monitor]
+    E -->|retrain| B
+    D --> F[💡 Apps and decisions]
+```
+ 
+## 🛠️ Tech stack
+ 
+**Languages**<br>
+<img src="https://skillicons.dev/icons?i=python,cpp,cs,java,js,ts,php" alt="Languages" />
+ 
+**Web**<br>
+<img src="https://skillicons.dev/icons?i=react,nodejs,html,css,tailwind,bootstrap" alt="Web" />
+ 
+**Data, cloud and hardware**<br>
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,gcp,aws,mysql,arduino" alt="Data, cloud and hardware" />
+ 
+**Tools**<br>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" alt="Tools" />
+ 
+Also: Pandas · NumPy · Power BI · Google Analytics · Chart.js · ESP8266 / NodeMCU · MQTT · Node-RED · Blynk · VMware · Cisco Packet Tracer · Balsamiq
+ 
+## 🚀 Featured projects
+ 
+| Project | What it is | Built with |
+|---|---|---|
+| 📡 **HydroSentinel** | IoT soil moisture monitoring and automated irrigation, designed around a Martian agriculture concept | ESP8266, MQTT, Node-RED, Blynk |
+| 🔄 **Lanka E-Loop** | Real-time operations and ERP platform for e-waste collection and upcycled manufacturing | React, TypeScript, JavaScript |
+| 🌍 **Eco-Tourism Cloud** | Travel platform with logging, planning tools and resource metrics | JavaScript, Tailwind, Chart.js |
+| 🏙️ **Urban Nexus** | Smart city prototype with citizen and admin dashboards | Figma |
+| 🏥 **RemoMed** | Telemedicine portal for scheduling and patient interaction | HTML5, Tailwind |
+| 🎵 **Sonicsieve** | Studio layout for managing audio file metadata | HTML5, Tailwind |
+ 
+## 🎮 Try my live apps
+ 
+| | | |
+|---|---|---|
+| [🧮 SkeuoCalc](https://skeuocalc.netlify.app/) | [🔐 GeoCrypt](https://geocrypt.netlify.app/) | [🧭 GeoNav](https://geonav-d-d.netlify.app/) |
+| [🕹️ Cyber Arcade 3D](https://cyber-arcade-nexus-3d.netlify.app/) | [📝 iOS Notes](https://notes-by-dm.netlify.app/) | [💡 SignalGlow](https://signalglow.netlify.app/) |
+| [⏰ Timely Aura](https://6a456a36d89a6ff20d199547--startling-palmier-a73f9f.netlify.app/) | [📊 GanttMaster](https://ganttmaster.netlify.app/) | [📅 Task Calendar](https://task-calendar-by-dm.netlify.app/) |
+| [🔤 ASCII Studio](https://ascii-studio-by-dm.netlify.app/) | [🎟️ PassCheck](https://passcheckbydm.netlify.app/) | [🌐 All in the Device Lab](https://devindu22.github.io/#showroom) |
+ 
+## 🤝 Leadership
+ 
+**NEXSPARK '25**: I launched and led a soft skills, IT and cybersecurity event at Gurulugomi Maha Vidyalaya, Kalutara North.
+ 
+## 📜 Certifications
+ 
+<details>
+<summary><b>Google and Google Cloud</b></summary>
+ 
+- Machine Learning on Google Cloud Specialization
+- MLOps: Machine Learning Operations
+- Production Machine Learning Systems
+- Google Cloud Big Data and Machine Learning Fundamentals
+- Generative AI Fundamentals
+- Google IT Support Specialization
+</details>
+ 
+<details>
+<summary><b>LinkedIn Learning highlights</b></summary>
+ 
+- Advanced NLP with Python for Machine Learning
+- Applied Machine Learning: Algorithms and Feature Engineering
+- MLOps Essentials: Model Deployment and Monitoring
+- Strategic Prompt Engineering: From Fundamentals to Expertise
+- Telling Stories with Data
+- [See the full vault on my portfolio](https://devindu22.github.io/#education)
+</details>
+ 
+## 📊 GitHub activity
+ 
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=devindu22&theme=react-dark&hide_border=true&area=true" alt="Contribution graph" />
 </p>
-
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=devindu22&theme=react&hide_border=true" alt="GitHub streak" />
+</p>
+ 
 ---
-
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=devindu22&color=00C2FF&style=flat-square&label=Profile+Views" alt="Profile Views" />
+ 
+<p align="center">
+  <i>"Continuous learning is the key to building meaningful technology."</i><br><br>
+  <img src="https://komarev.com/ghpvc/?username=devindu22&color=0ea5e9&style=flat-square&label=Profile+Views" alt="Profile views" />
 </p>
-
-> *"Continuous learning is the key to building meaningful technology."*
+ 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,50:06b6d4,100:0ea5e9&height=110&section=footer" alt="" />
+ 
