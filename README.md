@@ -106,9 +106,6 @@ Also: Pandas · NumPy · Power BI · Google Analytics · Chart.js · ESP8266 / N
 ## 📊 GitHub activity
  
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=devindu22&theme=react-dark&hide_border=true&area=true" alt="Contribution graph" />
-</p>
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=devindu22&theme=react&hide_border=true" alt="GitHub streak" />
 </p>
  
